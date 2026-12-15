@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Lab site admin</title>
+<meta name="claude:search" content="Admin editor for a lab website. Drag sections to reorder them, switch sections on or off, click any text in the live preview to edit it, add team members, projects and papers, then publish the changes to GitHub. A two-pane content editor like a simple website builder or CMS.">
+<meta name="robots" content="noindex">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600&family=Outfit:wght@500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/site.css">
+<link rel="stylesheet" href="assets/admin.css">
+</head>
+<body class="admin">
+<div class="bar">
+  <strong>Site admin</strong>
+  <button id="undo" title="Undo (Ctrl+Z)">Undo</button>
+  <button id="redo" title="Redo (Ctrl+Shift+Z)">Redo</button>
+  <span id="status" role="status"></span>
+  <a class="view" href="./" target="_blank" rel="noopener">View site</a>
+  <button id="settingsBtn">GitHub settings</button>
+  <button id="copy">Copy JSON</button>
+  <button id="download">Download JSON</button>
+  <button id="publish" class="primary">Publish</button>
+</div>
+<div id="draftBar" class="draft" hidden>
+  You have unpublished changes saved in this browser.
+  <button id="restore">Restore them</button><button id="discard">Discard</button>
+</div>
+<div class="layout">
+  <aside class="panel">
+    <h2>Pages</h2>
+    <p class="hint">Pages appear in the top menu. Switch one off to hide it.</p>
+    <ul id="pages"></ul>
+    <p><button id="addPage">Add page</button></p>
+    <h2>Sections on this page</h2>
+    <p class="hint">Drag to reorder. Switch off to hide from the site. Click a section to edit it, or click any text in the preview.</p>
+    <ul id="list"></ul>
+    <div class="add">
+      <select id="addType" aria-label="Section type">
+        <option value="intro">Text block</option>
+        <option value="pagehead">Page title</option>
+        <option value="pillars">Three boxes</option>
+        <option value="measurement">Measurement animation</option>
+        <option value="news">News</option>
+        <option value="figure">Image</option>
+        <option value="topics">Topics</option>
+        <option value="papers">Papers</option>
+        <option value="experiments">Experiments</option>
+        <option value="projects">Available projects</option>
+        <option value="team">Team</option>
+        <option value="join">Call to action</option>
+        <option value="contact">Contact</option>
+        <option value="hero">Big title</option>
+      </select>
+      <button id="addBtn">Add section</button>
+    </div>
+    <div id="editor"></div>
+  </aside>
+  <div class="preview"><div id="site"></div></div>
+</div>
+
+<dialog id="settings">
+  <form method="dialog">
+    <h2>GitHub settings</h2>
+    <p class="hint">Publishing commits <code>content.json</code> to your repository. GitHub Pages then updates the live site within a minute or two. The token is kept only in this browser.</p>
+    <label>Owner (user or organization)<input id="ghOwner" autocomplete="off"></label>
+    <label>Repository<input id="ghRepo" autocomplete="off"></label>
+    <label>Branch<input id="ghBranch" value="main" autocomplete="off"></label>
+    <label>Access token<input id="ghToken" type="password" autocomplete="off" placeholder="github_pat_…"></label>
+    <p class="hint">Create a fine-grained personal access token with <b>Contents: Read and write</b> for this repository only.</p>
+    <div class="row"><button value="cancel">Cancel</button><button id="saveSettings" value="ok" class="primary">Save</button></div>
+  </form>
+</dialog>
+
+<script src="assets/render.js"></script>
+<script src="assets/admin.js"></script>
+</body>
+</html>

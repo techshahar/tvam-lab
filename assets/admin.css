@@ -1,0 +1,56 @@
+body.admin{height:100vh;display:flex;flex-direction:column;overflow:hidden;font-size:15px}
+.admin button,.admin select,.admin input,.admin textarea{font:inherit;font-size:15px;color:var(--ink)}
+.admin button{min-height:36px;padding:6px 12px;border:1px solid var(--line);background:var(--bg);border-radius:6px;cursor:pointer}
+.admin button:hover{border-color:var(--sky)}
+.admin button:focus-visible,.admin input:focus-visible,.admin textarea:focus-visible,.admin select:focus-visible{outline:2px solid var(--sky);outline-offset:1px}
+.admin button.primary{background:var(--deep);color:#fff;border-color:var(--deep)}
+.bar{display:flex;gap:8px;align-items:center;flex-wrap:wrap;padding:10px 16px;border-bottom:1px solid var(--line);background:var(--bg)}
+.bar strong{font-family:Outfit,sans-serif;font-size:18px;margin-right:8px}
+#status{margin-right:auto;font-size:14px;color:var(--muted)}
+#status.err{color:#c0392b}
+[hidden]{display:none!important}
+.draft{padding:8px 16px;background:#fff4e8;color:#10223a;font-size:14px;display:flex;gap:10px;align-items:center;flex-wrap:wrap}
+.layout{flex:1;display:grid;grid-template-columns:380px minmax(0,1fr);min-height:0}
+.panel{overflow-y:auto;border-right:1px solid var(--line);padding:16px;background:var(--soft)}
+.panel h2{font-size:20px;margin:0 0 6px}
+.hint{font-size:13px;color:var(--muted)}
+.preview{overflow-y:auto;background:var(--bg)}
+.preview .top{position:static}
+@media(max-width:860px){body.admin{height:auto;overflow:visible}.layout{grid-template-columns:1fr}.panel{border-right:0;border-bottom:1px solid var(--line)}}
+
+#list,#pages{list-style:none;margin:10px 0;padding:0}
+#list li,#pages li{display:flex;align-items:center;gap:8px;padding:8px 10px;margin-bottom:6px;background:var(--bg);border:1px solid var(--line);border-radius:6px;cursor:grab}
+#pages li{cursor:pointer}
+#list li.on,#pages li.on{border-color:var(--sky);box-shadow:0 0 0 1px var(--sky)}
+#list li.off .nm,#pages li.off .nm{opacity:.45;text-decoration:line-through}
+#list li.over{border-top:3px solid var(--accent)}
+#list .grip{color:var(--muted);user-select:none}
+#list .nm,#pages .nm{flex:1;cursor:pointer;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+#list .nm small{color:var(--muted)}
+#list .mv{min-height:28px;padding:2px 8px}
+.sw{position:relative;width:40px;height:24px;flex:none}
+.sw input{opacity:0;position:absolute;inset:0;margin:0;cursor:pointer}
+.sw span{position:absolute;inset:0;border-radius:99px;background:var(--line);transition:.15s;pointer-events:none}
+.sw span::after{content:"";position:absolute;top:3px;left:3px;width:18px;height:18px;border-radius:50%;background:#fff;transition:.15s}
+.sw input:checked+span{background:var(--sky)}
+.sw input:checked+span::after{left:19px}
+.sw input:focus-visible+span{outline:2px solid var(--sky);outline-offset:2px}
+.add{display:flex;gap:8px;margin-bottom:20px}
+.add select{flex:1;padding:6px;border:1px solid var(--line);border-radius:6px;background:var(--bg)}
+
+#editor h3{font-size:18px;margin:8px 0 12px}
+#editor label{display:block;font-size:13px;color:var(--muted);margin-bottom:10px}
+#editor input,#editor textarea,#editor select,dialog input{display:block;width:100%;margin-top:4px;padding:8px;border:1px solid var(--line);border-radius:6px;background:var(--bg);font-size:16px}
+#editor textarea{min-height:90px;resize:vertical}
+#editor input[type=color]{height:40px;padding:2px}
+.item{border:1px solid var(--line);background:var(--bg);border-radius:6px;padding:10px;margin-bottom:10px}
+.item .ih{display:flex;gap:6px;align-items:center;margin-bottom:8px;font-size:13px;color:var(--muted)}
+.item .ih span{flex:1}
+.item .ih button{min-height:28px;padding:2px 8px}
+.img-row{display:flex;gap:6px;align-items:flex-end}
+.img-row input[type=text]{flex:1}
+.danger{color:#c0392b!important}
+dialog{border:1px solid var(--line);border-radius:10px;max-width:460px;width:calc(100% - 32px);background:var(--bg);color:var(--ink)}
+dialog label{display:block;font-size:13px;color:var(--muted);margin-bottom:10px}
+dialog .row{display:flex;gap:8px;justify-content:flex-end}
+.bar .view{font-size:15px;padding:6px 10px;color:var(--ink)}

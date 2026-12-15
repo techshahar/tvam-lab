@@ -1,0 +1,373 @@
+{
+  "site": {
+    "name": "TVAM Lab",
+    "department": "Topological Vibro-Acoustic Metamaterials · Mechanical Engineering, Technion",
+    "accent": "#ff7a1a",
+    "style": "standard",
+    "email": "your.email@technion.ac.il"
+  },
+  "pages": [
+    {
+      "id": "home",
+      "nav": "Home",
+      "enabled": true,
+      "sections": [
+        {
+          "id": "hero",
+          "type": "hero",
+          "enabled": true,
+          "title": "Structures that shape sound and vibration",
+          "subtitle": "We design, 3D print and measure topological and acoustic metamaterials: engineered structures that guide, trap and block waves in ways ordinary materials cannot."
+        },
+        {
+          "id": "pillars",
+          "type": "pillars",
+          "enabled": true,
+          "items": [
+            {
+              "title": "The noise problem",
+              "text": "Low-frequency noise and vibration are hard to stop. Their wavelengths reach meters, and a conventional absorber has to be roughly a quarter of a wavelength thick to work. Acoustic metamaterials get around this with small, engineered unit cells (tensioned membranes, resonating masses, tuned cavities) whose combined response opens band gaps where waves cannot travel, in a structure far thinner than the wavelength.",
+              "image": "assets/pillar-noise.svg",
+              "alt": "A sound wave hitting a metamaterial panel and leaving much weaker"
+            },
+            {
+              "title": "Constructed from",
+              "text": "Our unit cells are 3D printed in-house on desktop resin (SLA) printers. They give fine features, smooth surfaces and a choice of stiff, elastic and soft resins. A new geometry can go from an idea in the morning to a sample on the test rig the next day, so students iterate on real hardware, not only on simulations.",
+              "image": "assets/pillar-print.svg",
+              "alt": "A resin printer lifting a printed lattice out of its tank"
+            },
+            {
+              "title": "Measured by",
+              "text": "An impedance tube measures how a sample reflects, absorbs and transmits sound across frequency. A 3D scanning laser vibrometer measures, without touching it, how every point on a structure moves in all three directions, so we see full mode shapes and compare them directly with our models.",
+              "image": "assets/pillar-measure.svg",
+              "alt": "An impedance tube with microphones, and a laser scanning a vibrating sample"
+            }
+          ]
+        },
+        {
+          "id": "research-preview",
+          "type": "topics",
+          "enabled": true,
+          "heading": "What we work on",
+          "intro": "",
+          "linkLabel": "All research",
+          "linkTo": "#research",
+          "items": [
+            {
+              "title": "Topological phononics",
+              "text": "Lattices whose edges guide vibrations around sharp corners and defects without scattering back, borrowing ideas from topological physics."
+            },
+            {
+              "title": "Membrane-type metamaterials",
+              "text": "Thin tensioned membranes with small added masses that block low-frequency sound far better than their weight suggests."
+            },
+            {
+              "title": "Vibrations in the impedance tube",
+              "text": "How a printed sample's own structural vibration changes what the tube measures, and how to model it."
+            }
+          ]
+        },
+        {
+          "id": "measurement-home",
+          "type": "measurement",
+          "enabled": true,
+          "heading": "A membrane, scanned point by point",
+          "text": "A scanning laser vibrometer measures the velocity of one point at a time, then moves on. Stitch the points together and a full vibration pattern appears. Below, a simulated clamped square membrane: watch the scan build the map, then step through its first vibration modes.",
+          "caption": "Illustration: analytical mode shapes of a clamped square membrane, not measured data. Frequencies are relative to the first mode.",
+          "items": [
+            {
+              "value": "3",
+              "label": "velocity components per point"
+            },
+            {
+              "value": "15 × 15",
+              "label": "scan points in this example"
+            },
+            {
+              "value": "6",
+              "label": "modes shown"
+            }
+          ]
+        },
+        {
+          "id": "news-preview",
+          "type": "news",
+          "enabled": true,
+          "heading": "Recent results",
+          "intro": "",
+          "limit": "3",
+          "linkLabel": "All news",
+          "linkTo": "#news"
+        },
+        {
+          "id": "join",
+          "type": "join",
+          "enabled": true,
+          "heading": "Work with us.",
+          "text": "Liked vibration theory? Curious about acoustics? wnat to engineer unique experimental systems, in unique dynamic conditions?\n We're a new lab building our first experiments, and we're looking for MSc and PhD students who want to design a structure, print it and measure it themselves.",
+          "buttonLabel": "Open projects",
+          "buttonLink": "#join"
+        }
+      ]
+    },
+    {
+      "id": "research",
+      "nav": "Research",
+      "enabled": true,
+      "sections": [
+        {
+          "id": "research-head",
+          "type": "pagehead",
+          "enabled": true,
+          "title": "Research",
+          "text": "Three lines of work, all built on the same loop: model a structure, print it, measure how it vibrates, and compare."
+        },
+        {
+          "id": "research-projects",
+          "type": "experiments",
+          "enabled": true,
+          "heading": "Current projects",
+          "note": "Project descriptions are drafts, edit them in the admin page.",
+          "items": [
+            {
+              "title": "Structural vibrations inside an impedance tube",
+              "text": "Impedance tube measurements usually treat the sample as rigid or as a simple absorber. A printed metamaterial is neither: it vibrates, and its vibration changes the sound field the microphones see. We measure the sample's motion with the laser vibrometer while it sits in the tube, and build coupled structural–acoustic models that explain both.",
+              "image": ""
+            },
+            {
+              "title": "Membrane-type acoustic metamaterials",
+              "text": "A thin, tensioned membrane with a small mass attached behaves very differently from a plain panel: near its resonances it can reflect almost all low-frequency sound while weighing very little. We study how printing the frame, membrane and masses together lets us tune those resonances, and where printed membranes fall short of ideal ones.",
+              "image": ""
+            },
+            {
+              "title": "Topological vibro-acoustic lattices",
+              "text": "In some periodic lattices, waves travelling along an edge cannot scatter backwards, even at sharp corners or defects. We design printed lattices with such protected edge modes for structural vibrations and sound, and map their wave fields directly with the scanning vibrometer.",
+              "image": ""
+            }
+          ]
+        },
+        {
+          "id": "reading",
+          "type": "papers",
+          "enabled": true,
+          "heading": "Reading list",
+          "intro": "Our own publications will appear here. Until then, these are good places to start.",
+          "limit": ""
+        }
+      ]
+    },
+    {
+      "id": "measurement",
+      "nav": "Measurement",
+      "enabled": true,
+      "sections": [
+        {
+          "id": "measurement-head",
+          "type": "pagehead",
+          "enabled": true,
+          "title": "Inside a measurement",
+          "text": "How a vibrating structure becomes data."
+        },
+        {
+          "id": "measurement-full",
+          "type": "measurement",
+          "enabled": true,
+          "heading": "A membrane, scanned point by point",
+          "text": "The vibrometer's lasers hit one point on the sample, measure its velocity along three directions, then jump to the next point. With the sample driven by a shaker or a loudspeaker, a few hundred points are enough to reconstruct how the whole surface moves at every frequency.",
+          "caption": "Illustration: analytical mode shapes of a clamped square membrane, not measured data. Frequencies are relative to the first mode.",
+          "items": [
+            {
+              "value": "3",
+              "label": "velocity components per point"
+            },
+            {
+              "value": "15 × 15",
+              "label": "scan points in this example"
+            },
+            {
+              "value": "6",
+              "label": "modes shown"
+            }
+          ]
+        },
+        {
+          "id": "measurement-text",
+          "type": "intro",
+          "enabled": true,
+          "heading": "And in the impedance tube",
+          "text": "A loudspeaker at one end of the tube sends sound toward the sample. Microphones along the wall record the incident and reflected waves, and from them we calculate how much sound the sample absorbs, reflects and lets through at each frequency."
+        }
+      ]
+    },
+    {
+      "id": "news",
+      "nav": "News",
+      "enabled": true,
+      "sections": [
+        {
+          "id": "news-head",
+          "type": "pagehead",
+          "enabled": true,
+          "title": "News",
+          "text": "New results, new equipment and the people behind them."
+        },
+        {
+          "id": "news-all",
+          "type": "news",
+          "enabled": true,
+          "heading": "",
+          "intro": "",
+          "limit": "",
+          "linkLabel": "",
+          "linkTo": ""
+        }
+      ]
+    },
+    {
+      "id": "team",
+      "nav": "Team",
+      "enabled": true,
+      "sections": [
+        {
+          "id": "team-head",
+          "type": "pagehead",
+          "enabled": true,
+          "title": "Team",
+          "text": "Engineers who like to model a structure, print it and measure it themselves."
+        },
+        {
+          "id": "team-all",
+          "type": "team",
+          "enabled": true,
+          "heading": "",
+          "intro": ""
+        }
+      ]
+    },
+    {
+      "id": "join",
+      "nav": "Join us",
+      "enabled": true,
+      "sections": [
+        {
+          "id": "join-head",
+          "type": "pagehead",
+          "enabled": true,
+          "title": "Join us",
+          "text": "We take MSc and PhD students who enjoyed vibration theory and are curious about acoustics. No metamaterials background needed; we'll teach you the rest."
+        },
+        {
+          "id": "join-projects",
+          "type": "projects",
+          "enabled": true,
+          "heading": "Available projects",
+          "intro": "Each one can start small and grow into a thesis.",
+          "note": "Sample projects, edit them in the admin page."
+        },
+        {
+          "id": "contact",
+          "type": "contact",
+          "enabled": true,
+          "heading": "How to apply",
+          "address": "Send a short note about what you'd like to work on, with your CV and grades, to the email below.\n\nFaculty of Mechanical Engineering\nTechnion – Israel Institute of Technology\nHaifa 3200003, Israel",
+          "email": "your.email@technion.ac.il"
+        }
+      ]
+    }
+  ],
+  "data": {
+    "news": [
+      {
+        "date": "Sample",
+        "title": "The impedance tube is up and running",
+        "text": "First absorption measurements on printed samples. Sample news item, replace it in the admin page.",
+        "link": ""
+      },
+      {
+        "date": "Sample",
+        "title": "First printed membrane metamaterials",
+        "text": "Frames, membranes and masses printed in one piece. Sample news item.",
+        "link": ""
+      },
+      {
+        "date": "Sample",
+        "title": "We're recruiting MSc students",
+        "text": "See the available projects on the Join us page. Sample news item.",
+        "link": "#join"
+      }
+    ],
+    "team": [
+      {
+        "name": "Lab head",
+        "role": "Principal investigator",
+        "bio": "Add a name, photo and short bio in the admin page.",
+        "photo": "",
+        "link": ""
+      },
+      {
+        "name": "Open position",
+        "role": "MSc student",
+        "bio": "We're recruiting. See Join us.",
+        "photo": "",
+        "link": "#join"
+      },
+      {
+        "name": "Open position",
+        "role": "MSc student",
+        "bio": "We're recruiting. See Join us.",
+        "photo": "",
+        "link": "#join"
+      },
+      {
+        "name": "Open position",
+        "role": "PhD student",
+        "bio": "Background in vibrations, acoustics or solid mechanics welcome.",
+        "photo": "",
+        "link": "#join"
+      }
+    ],
+    "projects": [
+      {
+        "title": "Seeing a sample vibrate inside the impedance tube",
+        "text": "Measure a printed sample's motion with the laser vibrometer while the tube drives it, and find out how much its vibration changes the measured absorption.",
+        "level": "MSc",
+        "status": "Open"
+      },
+      {
+        "title": "Tuning printed membrane metamaterials",
+        "text": "Design, print and test membrane unit cells with added masses, and map how frame stiffness and membrane thickness shift their resonances.",
+        "level": "MSc",
+        "status": "Open"
+      },
+      {
+        "title": "Mapping topological edge waves",
+        "text": "Print a lattice with protected edge modes and use the scanning vibrometer to watch vibrations travel around its corners.",
+        "level": "MSc / PhD",
+        "status": "Open"
+      }
+    ],
+    "papers": [
+      {
+        "year": "2000",
+        "title": "Locally resonant sonic materials",
+        "authors": "Z. Liu, X. Zhang, Y. Mao, Y. Y. Zhu, Z. Yang, C. T. Chan, P. Sheng",
+        "venue": "Science 289, 1734",
+        "link": ""
+      },
+      {
+        "year": "2008",
+        "title": "Membrane-type acoustic metamaterial with negative dynamic mass",
+        "authors": "Z. Yang, J. Mei, M. Yang, N. H. Chan, P. Sheng",
+        "venue": "Physical Review Letters 101, 204301",
+        "link": ""
+      },
+      {
+        "year": "2015",
+        "title": "Observation of phononic helical edge states in a mechanical topological insulator",
+        "authors": "R. Süsstrunk, S. D. Huber",
+        "venue": "Science 349, 47",
+        "link": ""
+      }
+    ]
+  }
+}

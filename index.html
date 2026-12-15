@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>TVAM Lab</title>
+<meta name="claude:search" content="Example website for a new acoustic and vibration metamaterials research lab at a university mechanical engineering faculty. The home page previews the noise problem, how samples are 3D printed and measured, research topics, an animated laser-vibrometer scan and recent news, with separate pages for research, team and open student projects. Clean academic lab site with a deep navy title band and orange accents.">
+<meta name="description" content="Topological Vibro-Acoustic Metamaterials lab, Faculty of Mechanical Engineering, Technion.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600&family=Outfit:wght@500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/site.css">
+</head>
+<body>
+<div id="site"><p class="wrap" style="padding:40px 24px">Loading…</p></div>
+<script src="assets/render.js"></script>
+<script>
+{
+  const root = document.getElementById('site');
+  let C = null;
+  function route() {
+    const id = location.hash.slice(1);
+    const i = C.pages.findIndex((p, k) => k > 0 && p.enabled && p.id === id);
+    LabSite.render(C, root, { page: i > 0 ? i : 0 });
+    window.scrollTo(0, 0);
+  }
+  fetch('content.json', { cache: 'no-store' })
+    .then(r => { if (!r.ok) throw new Error(r.status); return r.json(); })
+    .then(c => { C = c; route(); addEventListener('hashchange', route); })
+    .catch(() => { root.innerHTML = '<p class="wrap" style="padding:40px 24px">Could not load the site content.</p>'; });
+}
+</script>
+</body>
+</html>
