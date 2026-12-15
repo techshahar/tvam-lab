@@ -28,7 +28,7 @@
               "title": "The noise problem",
               "text": "Low-frequency noise and vibration are hard to stop. Their wavelengths reach meters, and a conventional absorber has to be roughly a quarter of a wavelength thick to work. Acoustic metamaterials get around this with small, engineered unit cells (tensioned membranes, resonating masses, tuned cavities) whose combined response opens band gaps where waves cannot travel, in a structure far thinner than the wavelength.",
               "image": "assets/pillar-noise.svg",
-              "alt": "A sound wave hitting a metamaterial panel and leaving much weaker"
+              "alt": "check by sh"
             },
             {
               "title": "Constructed from",
