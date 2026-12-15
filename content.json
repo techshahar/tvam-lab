@@ -13,6 +13,13 @@
       "enabled": true,
       "sections": [
         {
+          "id": "dfsafffffffds",
+          "type": "intro",
+          "enabled": true,
+          "heading": "check-check-check",
+          "text": "Write something here."
+        },
+        {
           "id": "hero",
           "type": "hero",
           "enabled": true,
