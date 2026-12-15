@@ -166,7 +166,7 @@
     {
       "id": "measurement",
       "nav": "Measurement",
-      "enabled": true,
+      "enabled": false,
       "sections": [
         {
           "id": "measurement-head",
